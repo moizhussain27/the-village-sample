@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Village Farmhouse, Karachi | Sample website by Moiz Hussain</title>
+<meta name="description" content="Sample website, not the official site. The Village Farmhouse, Gadap Town, Karachi. 3 acres with pool, kids' pool, cricket ground, lake and mini zoo. Day slot 8am to 6pm, night slot 8pm to 6am. Book on WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="The Village Farmhouse, sample website">
+<meta property="og:description" content="A sample made by Moiz Hussain. Not the official site.">
+<meta property="og:image" content="https://moizhussain27.github.io/the-village-sample/img/og.jpg"><meta property="og:url" content="https://moizhussain27.github.io/the-village-sample/"><meta property="og:type" content="website">
+<meta name="theme-color" content="#0f2a3a">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className=matchMedia('(prefers-reduced-motion:reduce)').matches?'j':'j m'</script>
+<style>
+@font-face{font-family:Outfit;src:url(fonts/outfit.woff2) format('woff2');font-weight:300 900;font-display:swap}
+:root{--nv:#0f2a3a;--or:#f5892b;--gr:#0c7a50;--pk:#ff4fc8;--cr:#fff4e2;--g:clamp(18px,4vw,64px);--bg:var(--cr);--fg:var(--nv);--ac:var(--or);--at:#0f2a3a}
+.night{--bg:#0b1d2a;--fg:#fff4e2;--ac:var(--pk);--at:#0b1d2a}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:60px}
+body{font:500 clamp(17px,1.2vw,20px)/1.48 Outfit,Arial,sans-serif;color:var(--fg);background:var(--bg);transition:background-color .5s,color .5s}
+main,footer{overflow-x:clip}img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit}
+h1,h2,.x{font-weight:900;text-transform:uppercase;line-height:.86;letter-spacing:-.045em;text-wrap:balance}
+h2{font-size:clamp(50px,10.4vw,190px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border-radius:12px;background:var(--ac);color:var(--at);font:800 18px Outfit,Arial;text-decoration:none;border:0;cursor:pointer;transition:background-color .4s}
+.btn:hover{background:#fff;color:var(--nv)}:focus-visible{outline:4px solid var(--fg);outline-offset:3px}
+.bar{position:fixed;z-index:40;inset:10px var(--g) auto;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}.bar>*{pointer-events:auto}
+.logo{width:clamp(108px,10vw,160px);background:#fff;border-radius:12px;padding:7px 9px;display:block}.bar .btn{min-height:50px;padding:0 20px}
+.bar .r{display:flex;gap:8px}
+/* one day */
+.day{position:relative;color:#fff;background:var(--nv)}
+.st{position:relative;height:100svh;min-height:330px;overflow:hidden}
+.day .l{position:absolute;inset:0;opacity:0}.day .l:first-child{opacity:1}
+.day .l img{object-position:50% 100%}.day .l:nth-child(2) img{object-position:34% 30%}.day .l:nth-child(3) img{object-position:72% 70%}.day .l:nth-child(4) img{object-position:52% 60%}
+.day h1{position:absolute;left:var(--g);right:var(--g);top:calc(clamp(78px,7vw,112px) + 30px);font-size:20.6vw;line-height:.74;white-space:nowrap;display:flex;align-items:flex-end;color:var(--nv)}
+.day h1 small{font-size:.225em;letter-spacing:-.01em;writing-mode:vertical-rl;transform:rotate(180deg);line-height:.9;margin:0 .22em .16em 0}
+.day h1.w{color:#fff;opacity:0}
+.sun{position:absolute;z-index:2;width:clamp(124px,15vw,230px);aspect-ratio:1;border-radius:50%;left:56%;top:52%;background:var(--or);color:var(--nv);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.sun b{font-size:clamp(36px,4.5vw,70px);line-height:.9;letter-spacing:-.05em;font-weight:900;white-space:nowrap}.sun span{font-size:clamp(13px,1.1vw,17px);font-weight:800;margin-top:6px}
+.sun:before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--pk);opacity:var(--n,0);z-index:-1}.sun{isolation:isolate}
+.day .go{position:absolute;z-index:3;left:0;right:0;bottom:0;padding:60px var(--g) calc(22px + env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:flex-end;gap:20px;background:linear-gradient(transparent,rgba(8,22,32,.8) 55%)}
+.day .go p{font-weight:700;font-size:1.12em;line-height:1.25;max-width:20em}
+.day .go .btn{background:var(--or);color:var(--nv);flex:none}.day .go .btn:hover{background:#fff}
+.m .day{height:330svh}.m .day .st{position:sticky;top:0;height:100svh;height:100dvh}.m .sun{left:0;top:0;will-change:transform}
+/* shift */
+.sh{padding:clamp(80px,13vh,150px) var(--g) 0}
+.sw{display:grid;grid-template-columns:1fr 1fr;border:5px solid var(--fg);border-radius:999px;position:relative;margin:clamp(26px,5vh,54px) 0;overflow:hidden;max-width:980px}
+.sw button{font:900 clamp(34px,7.4vw,112px)/1 Outfit,Arial;letter-spacing:-.05em;text-transform:uppercase;padding:.22em 0 .26em;border:0;background:none;color:var(--fg);cursor:pointer;position:relative;z-index:1}
+.sw button[aria-pressed=true]{color:var(--at)}
+.sw:before{content:"";position:absolute;left:0;top:0;bottom:0;width:50%;background:var(--ac);border-radius:999px;transition:transform .45s cubic-bezier(.3,1.2,.4,1),background-color .4s}
+.night .sw:before{transform:translateX(100%)}
+.inf{display:grid;grid-template-columns:5fr 4fr 4fr;gap:24px var(--g);padding-bottom:clamp(36px,6vh,70px);align-items:end}
+.inf .x{font-size:clamp(40px,4.6vw,86px)}.inf span{display:block;font-weight:700;margin-bottom:8px}.inf small{grid-column:1/-1;font-size:1em}
+.two{position:relative;overflow:hidden}.two .nn{position:absolute;inset:0;opacity:0;transition:opacity .6s}.night .two .nn{opacity:1}
+.sh .two{margin:0 calc(var(--g)*-1);height:min(56vw,92svh)}
+html:not(.j) .sw{display:none}
+/* stack */
+.card{position:relative;height:100svh;min-height:330px;overflow:hidden;color:#fff;background:var(--nv)}.m .card{height:100lvh;position:sticky;top:0;margin-bottom:32svh}.m .card:last-child{margin-bottom:0}
+.card .two,.card>img{position:absolute;inset:0}
+.card .t{position:absolute;left:0;right:0;top:0;padding:calc(clamp(78px,7vw,112px) + 34px) var(--g) 26vh;display:flex;justify-content:space-between;align-items:flex-start;gap:14px 40px;background:linear-gradient(rgba(8,22,32,.78) 45%,transparent)}
+.card h2{font-size:clamp(58px,13.5vw,250px)}.card p{max-width:23em;font-weight:600;flex:0 1 23em}
+/* rest */
+.ev{position:relative;background:var(--gr);color:#fff;padding:clamp(80px,14vh,160px) var(--g)}
+.ev p:first-child{font-weight:800;font-size:1.2em;margin-bottom:26px}.ev .x{font-size:clamp(48px,11.4vw,210px);line-height:.92}.ev .x span{display:block}.ev .x span:nth-child(2){margin-left:14vw}.ev .x span:nth-child(3){margin-left:5vw}.ev .x span:nth-child(4){margin-left:24vw}
+.ls{display:grid;grid-template-columns:5fr 7fr}.ls .im{min-height:90svh}.ls .t{padding:clamp(80px,13vh,150px) var(--g)}
+.ls h2{font-size:clamp(50px,8vw,150px)}.ls ul{list-style:none;padding:0;margin-top:40px;columns:2;column-gap:40px}.ls li{break-inside:avoid;font-weight:800;font-size:clamp(20px,1.9vw,32px);line-height:1.1;letter-spacing:-.02em;padding:0 0 20px}
+.fi{background:var(--or);color:var(--nv);display:grid;grid-template-columns:7fr 5fr;align-items:end;gap:30px var(--g);padding:clamp(80px,13vh,150px) var(--g)}.fi p{margin-bottom:18px}.fi .btn{background:var(--nv);color:#fff}
+.bo{padding:clamp(80px,12vh,140px) var(--g);display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,100px)}.bo .s p{max-width:27em;margin-top:24px}.bo .s a{font-weight:800}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px}label,legend{font-weight:800;display:block;margin-bottom:6px;padding:0}fieldset{border:0;padding:0;grid-column:1/-1;min-width:0}.w{grid-column:1/-1}
+input:not([type=radio]),select{width:100%;min-width:0;height:56px;font:600 17px Outfit,Arial;color:var(--nv);background:#fff;border:2px solid var(--nv);border-radius:12px;padding:0 14px;-webkit-appearance:none;appearance:none}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}.seg label{position:relative;margin:0}.seg input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.seg span{display:block;padding:12px 16px 14px;border-radius:12px;background:#fff;color:var(--nv);border:2px solid var(--nv);font-size:22px;font-weight:900;line-height:1.1}.seg small{display:block;font-size:15px;font-weight:600;margin-top:4px}
+.seg input:checked+span{background:var(--ac);color:var(--at);border-color:var(--ac)}.seg input:focus-visible+span{outline:4px solid var(--fg);outline-offset:2px}
+.msg{background:#e2ffd8;color:#10240f;padding:16px;border-radius:12px;white-space:pre-wrap;font-size:16px;overflow-wrap:anywhere}[data-err]{color:#a10000;font-weight:800;min-height:1.6em}.night [data-err]{color:#ffb3b3}
+form .btn{width:100%;min-height:66px;font-size:20px}html:not(.j) .needjs{display:none!important}
+footer{background:var(--nv);color:#fff;padding:clamp(60px,10vh,110px) var(--g) 28px}footer .x{font-size:22.4vw;line-height:.8;white-space:nowrap;margin-left:-.04em}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 26px;font-weight:800;margin:40px 0 20px}footer nav a{min-height:42px;display:inline-flex;align-items:center}.sample{border-top:4px solid var(--or);padding-top:16px;font-weight:700}
+/* form and buttons answer the finger */
+.btn,.picks button,.rail button,.ar button,.sw{transition:background-color .3s,color .3s,scale .18s}.btn:active,.picks button:active,.rail button:active,.ar button:active{scale:.94}
+.m form input:checked+span{animation:pick .38s cubic-bezier(.2,1.8,.4,1)}@keyframes pick{from{scale:.93}}
+.m .msg.hit{animation:hit .5s}@keyframes hit{30%{scale:1.015;background:#b9f5a0}}
+.sent{font-weight:800;margin-top:14px}.sent a{display:inline-block;padding:6px 0}
+.bar .logo{transition:transform .35s}.bar .btn{transition:transform .35s,background-color .3s,scale .18s}.bar.nolog .logo:not(:focus-visible),.bar.nobtn .logo:not(:focus-visible){transform:translateY(-140%)}.bar.nobtn .btn{transform:translateY(-140%);visibility:hidden}html:not(.m) .bar *{transition:none}
+.bar .btn{box-shadow:0 0 0 3px var(--nv)}
+/* lights of the village */
+.wd{display:inline-block;opacity:.14}.in .wd,.in.wd{opacity:1;animation:bulb .7s steps(1) both;animation-delay:calc(var(--i)*130ms)}@keyframes bulb{0%{opacity:.14}18%{opacity:1}30%{opacity:.3}44%{opacity:1}58%{opacity:.5}70%{opacity:1}}
+.m .sh .two{overflow:hidden}.m .sh .two img,.m .card>img,.m .card .two img{will-change:transform}
+.m .ev .x span{transition:color .35s;will-change:transform}.m .ev .x span.on{color:#ffb45e}
+.ls li{position:relative}.m .ls li{padding-left:30px}.m .ls li:before{content:"";position:absolute;left:0;top:.3em;width:.5em;height:.5em;border-radius:50%;background:var(--fg);opacity:.2}.m .ls li.in:before{opacity:1;background:var(--ac);box-shadow:0 0 16px var(--ac);animation:bulb .8s steps(1) both .2s}
+.ls .im{overflow:hidden}
+.m .inf.flip .x{animation:flip .5s cubic-bezier(.2,1.4,.4,1)}@keyframes flip{from{transform:translateY(.35em) scaleY(.4);opacity:.2}}
+.set{display:none}.m .set{display:block;position:absolute;left:0;right:0;top:0;height:calc(clamp(60px,10vh,110px) + 22.4vw*.72);overflow:hidden;pointer-events:none}.set i{position:absolute;right:9vw;bottom:0;width:38vw;aspect-ratio:1;border-radius:50%;background:var(--ac);will-change:transform}.m footer{position:relative;padding-top:calc(clamp(60px,10vh,110px) + 8vw)}.m .set{height:calc(clamp(60px,10vh,110px) + 8vw + 22.4vw*.765)}.m footer .x{position:relative}
+@media(max-width:820px){
+ .day .go{flex-direction:column;align-items:stretch;gap:14px}.inf{grid-template-columns:1fr 1fr}.inf div:first-child{grid-column:1/-1}.inf .x{font-size:11.5vw}.inf div:first-child .x{font-size:14.4vw}
+ .sh .two{height:64vw}.card .t{flex-direction:column;align-items:flex-start}.card h2{font-size:19.5vw}.card p{flex:none}
+ .m .card.wing,.card.wing{height:auto;min-height:0;display:flex;flex-direction:column-reverse}.card.wing>img{position:static;aspect-ratio:1.45;object-position:34% 50%}.card.wing .t{position:static;padding:54px var(--g) 30px;background:none}
+ .ls,.fi,.bo{grid-template-columns:1fr}.ls .im{min-height:66svh}
+}
+@media(max-width:480px){form{grid-template-columns:1fr}.ls ul{columns:1}.ls li{padding-bottom:14px}}
+@media(max-height:480px) and (orientation:landscape){
+ .logo{width:84px;padding:5px 7px}.day h1{font-size:17vw;top:80px}.day .go{flex-direction:row;align-items:flex-end;padding-bottom:12px}.day .go p{font-size:1em}.sun{width:104px}.sun b{font-size:30px}.sun span{font-size:12px;margin-top:2px}
+ .card .t{flex-direction:row;padding-top:84px}.m .card.wing,.card.wing{height:100svh;display:block}.card.wing>img{position:absolute;aspect-ratio:auto}.card.wing .t{position:absolute;padding-top:84px;background:linear-gradient(rgba(8,22,32,.78) 45%,transparent)}.card h2{font-size:13vw}.ls,.fi,.bo{grid-template-columns:1fr 1fr}.inf{grid-template-columns:5fr 4fr 4fr}.inf div:first-child{grid-column:auto}.inf .x,.inf div:first-child .x{font-size:5vw}
+}
+.tag{display:block;width:fit-content;background:var(--nv);color:#fff;font:700 13px/1.3 Outfit,Arial;padding:6px 10px;border-radius:7px;margin:0 0 10px}
+</style>
+</head>
+<body>
+<header class="bar"><a class="logo" href="#top" aria-label="The Village Farmhouse, top of page"><img src="img/logo.png" alt="The Village Entertainment Farmhouse" width="401" height="273"></a><a class="btn" href="#book">Book a slot</a></header>
+<main id="top">
+<section class="day" data-day><div class="st">
+ <div class="l"><img src="img/s-day.webp" width="1152" height="701" alt="The Village gardens under a blue sky"></div><div class="l"><img loading="lazy" src="img/s-sun.webp" alt="Pool and green umbrella under an orange sky"></div><div class="l"><img loading="lazy" src="img/s-dusk.webp" alt="Garden paths and the round gazebo at dusk"></div><div class="l"><img loading="lazy" src="img/s-night.webp" alt="The gazebo glowing pink at night"></div>
+ <h1><small>The</small>Village</h1>
+ <div class="sun" aria-hidden="true"><b data-t>8 am</b><span data-s>day slot</span></div>
+ <div class="go"><p><span class="tag">Sample by Moiz Hussain. Not the official site.</span>One village, two shifts. Three acres in Gadap Town, by day or by night.</p><a class="btn" href="#book">Book on WhatsApp</a></div></div></section>
+
+<section class="sh"><h2>Which shift is yours?</h2>
+ <div class="sw" role="group" aria-label="Day or night"><button type="button" data-m="day" aria-pressed="true">Day</button><button type="button" data-m="night" aria-pressed="false">Night</button></div>
+ <div class="inf" aria-live="polite"><div><span>The hours</span><p class="x" data-h>8am to 6pm</p></div><div><span>Weekday</span><p class="x" data-wd>25,000</p></div><div><span>Weekend</span><p class="x" data-we>30,000</p></div>
+ <small>Rupees, from their 2026 poster. Confirm on WhatsApp.<noscript> Night slot, 8pm to 6am: 30,000 weekday, 35,000 weekend.</noscript></small></div>
+ <div class="two"><img loading="lazy" src="img/air-day.webp" alt="The Village from the air by day, with the blue pool roof"><img class="nn" loading="lazy" src="img/air-night.webp" alt="The Village from the air at night, paths lit in pink and gold"></div></section>
+
+<div class="stack">
+<section class="card"><div class="two"><img loading="lazy" src="img/pool-day.webp" alt="The covered pool with its slide"><img class="nn" loading="lazy" src="img/pool-night.webp" alt="The pool lit up at night"></div><div class="t"><h2>Swim</h2><p>The main pool under its blue roof, and a separate pool for the kids.</p></div></section>
+<section class="card"><div class="two"><img loading="lazy" src="img/gaz-day.webp" alt="The round gazebo at sunset beside a lit palm bed"><img class="nn" loading="lazy" src="img/gaz-night.webp" alt="The round gazebo lit with warm lights at night"></div><div class="t"><h2>Sit</h2><p>The round gazebo, a dining area and two lounges for 40 to 50 people.</p></div></section>
+<section class="card"><img loading="lazy" src="img/play.webp" alt="Lawn with a roundabout, slides and swings"><div class="t"><h2>Play</h2><p>Cricket ground, park and play area, and indoor games.</p></div></section>
+<section class="card wing"><img loading="lazy" src="img/wings.webp" alt="Large colourful wings painted on a white wall"><div class="t"><h2>Pose</h2><p>Stand between the painted wings and take the photo.</p></div></section>
+</div>
+
+<section class="ev"><p>They host</p><p class="x"><span>Birthdays</span><span>Mehndi</span><span>Qawwali</span><span>School</span><span>Office days</span></p></section>
+
+<section class="ls"><div class="im"><img loading="lazy" src="img/flower.webp" alt="Tall bougainvillea in pink and white"></div><div class="t"><h2>Also in the village.</h2><ul><li>A lake with ducks</li><li>A mini zoo</li><li>BBQ</li><li>AC bedrooms</li><li>Foosball</li><li>Generator</li><li>Large car park</li><li>3 acres to walk</li></ul></div></section>
+
+<section class="fi"><h2>15 minutes from <span style="white-space:nowrap">Al-Habib.</span></h2><div><p>Saleh Muhammad Goth, Gadap Town, Karachi. About 15 minutes from Al-Habib Restaurant on Super Highway.<br>Google Plus code: <strong>4554+R6 Karachi</strong></p><p>Rated 4.4 out of 5 on Google from 181 reviews, seen 20 December 2026.</p>
+<a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=The+Village+Farmhouse+Gadap+Karachi">Open in Google Maps</a></div></section>
+
+<section class="bo" id="book"><div class="s"><h2>Take the village.</h2><p>Fill this in and WhatsApp opens with your message written. You check it and press send.</p><p>Or write directly: <a href="https://wa.me/923000092828" target="_blank" rel="noopener">0300 0092828</a></p></div>
+<form data-wa="923000092828" data-place="The Village Farmhouse" action="https://wa.me/923000092828" target="_blank">
+<div><label for="n">Your name</label><input id="n" name="name" autocomplete="name" data-line="Name"></div>
+<div><label for="d">Date</label><input id="d" type="date" name="date" required data-line="Date"></div>
+<fieldset><legend>Slot</legend><div class="seg"><label><input type="radio" name="slot" value="Day, 8am to 6pm" data-line="Slot" checked><span>Day<small>8am to 6pm</small></span></label><label><input type="radio" name="slot" value="Night, 8pm to 6am" data-line="Slot"><span>Night<small>8pm to 6am</small></span></label></div></fieldset>
+<div><label for="g">Guests</label><input id="g" name="guests" type="number" inputmode="numeric" min="1" data-line="Guests"></div>
+<div><label for="o">Occasion</label><select id="o" name="occasion" data-line="Occasion"><option value="">Choose one</option><option>Family picnic</option><option>Friends</option><option>Birthday</option><option>Mehndi</option><option>Qawwali night</option><option>School trip</option><option>Corporate event</option></select></div>
+<div class="w needjs"><label>Your message</label><div class="msg" data-msg></div></div>
+<div class="w"><p data-err role="alert"></p><button class="btn">Open in WhatsApp</button></div></form></section>
+</main>
+<footer><div class="set" aria-hidden="true"><i></i></div><p class="x">Village</p><nav aria-label="Contact"><a href="https://wa.me/923000092828" target="_blank" rel="noopener">WhatsApp 0300 0092828</a><a href="mailto:thevillagefarmhouse1@gmail.com">Email</a><a href="https://www.facebook.com/thevillagefarmhouse1" target="_blank" rel="noopener">Facebook</a></nav>
+<p class="sample">Sample website made by Moiz Hussain. Not the official site.</p></footer>
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},E=document.documentElement,M=E.classList.contains('m'),sl=document.querySelectorAll('[name=slot]'),sb=document.querySelectorAll('[data-m]');
+function mode(n){document.body.classList.toggle('night',n);sb[0].setAttribute('aria-pressed',!n);sb[1].setAttribute('aria-pressed',n);$('[data-h]').textContent=n?'8pm to 6am':'8am to 6pm';$('[data-wd]').textContent=n?'30,000':'25,000';$('[data-we]').textContent=n?'35,000':'30,000';
+ var I=$('.inf');I.classList.remove('flip');void I.offsetWidth;I.classList.add('flip');sl[n?1:0].checked=true;document.dispatchEvent(new Event('book:update'))}
+sb[0].onclick=function(){mode(false)};sb[1].onclick=function(){mode(true)};[].forEach.call(sl,function(r,i){r.addEventListener('change',function(){mode(i==1)})});
+if(!M)return;
+/* headline words, then one class when a thing comes into view */
+function split(h){[].slice.call(h.childNodes).forEach(function(n){if(n.nodeType==3){var f=document.createDocumentFragment();n.textContent.split(/(\s+)/).forEach(function(t){if(!t)return;if(/^\s/.test(t)){f.append(' ');return}var s=document.createElement('span');s.className='wd';s.textContent=t;f.append(s)});n.replaceWith(f)}else if(n.nodeType==1&&n.tagName!='BR')n.classList.add('wd')});[].forEach.call(h.querySelectorAll('.wd'),function(s,i){s.style.setProperty('--i',i)})}
+function each(q,f){[].forEach.call(document.querySelectorAll(q),f)}
+var seen=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;seen.unobserve(e.target);e.target.classList.add('in');e.target.dispatchEvent(new Event('seen'))})},{threshold:.18,rootMargin:'0px 0px -6% 0px'});
+each('.sh h2,.ls h2,.fi h2,.bo h2',function(h){split(h);seen.observe(h)});each('.ls li',function(e){seen.observe(e)});
+var hb=$('.fi h2'),nb=hb.querySelector('.wd'),ft=$('footer'),sd=$('.set i'),ld=0,ew=document.querySelectorAll('.ev .x span'),zo=[];
+each('.sh .two,.card,.ls .im',function(e){zo.push([e,e.querySelectorAll('img')])});
+/* the 15 minutes tick up */
+hb.addEventListener('seen',function(){var t0=0;nb.style.minWidth=nb.offsetWidth+'px';requestAnimationFrame(function f(t){t0=t0||t;var e=Math.min(1,(t-t0)/1100);nb.textContent=Math.max(1,Math.round(15*e));if(e<1)requestAnimationFrame(f)})});
+var day=$('[data-day]'),st=day.querySelector('.st'),L=day.querySelectorAll('.l'),h=day.querySelector('h1'),w=h.cloneNode(true),sun=$('.sun'),T=$('[data-t]'),S=$('[data-s]'),q=0,last='';
+w.className='w';w.setAttribute('aria-hidden','true');h.after(w);[].forEach.call(L,function(l){l.firstElementChild.loading='eager'});
+var c=function(v){return v<0?0:v>1?1:v},sg=function(p,a,b){return c((p-a)/(b-a))};
+function rest(){var H=innerHeight;zo.forEach(function(z){var r=z[0].getBoundingClientRect();if(r.bottom<0||r.top>H)return;var k=1+.2*c(r.top/H);[].forEach.call(z[1],function(i){i.style.transform='scale('+k+')'})});
+ var r=ew[0].parentNode.getBoundingClientRect();if(r.bottom>0&&r.top<H)[].forEach.call(ew,function(s,i){var y=r.top+(i+.5)*r.height/ew.length,p=c(1-y/H);s.style.transform='translateX('+(i%2?1-p:p)*9+'vw)';s.classList.toggle('on',Math.abs(y-H*.5)<r.height/ew.length*.55)});
+ r=ft.getBoundingClientRect();if(r.top<H){var g=c((H-r.top)/Math.min(r.height,H));sd.style.transform='translateY('+(-58+g*108)+'%)'}}
+function draw(){q=0;rest();var r=day.getBoundingClientRect();if(r.bottom<0)return;var p=c(-r.top/(r.height-innerHeight)),W=innerWidth,H=st.offsetHeight,d=sun.offsetWidth;
+ var a=sg(p,.29,.39),b=sg(p,.47,.55),e=sg(p,.72,.84);L[1].style.opacity=a;L[2].style.opacity=b;L[3].style.opacity=e;
+ var k=sg(p,.49,.53);w.style.opacity=k;h.style.opacity=1-k;sun.style.setProperty('--n',k);
+ var top=h.offsetTop+h.offsetHeight,bot=H-st.querySelector('.go').offsetHeight+40,room=Math.max(0,bot-top-d),u=c(p/.96);
+ var g=Math.min(W*.04,60),x=g+(W-2*g-d)*u,y=top+14+room*(1-Math.sin(Math.PI*(.12+u*.76)))*.9+(1-ld)*H*.45;sun.style.transform='translate('+x+'px,'+y+'px)';
+ var hr=Math.round(8+22*c(p/.97)),o=hr%24,t=(o%12||12)+' '+(o<12?'am':'pm');if(t!=last){last=t;T.textContent=t;S.textContent=hr<=18?'day slot':hr<20?'changeover':'night slot'}}
+function rq(){if(!q)q=requestAnimationFrame(draw)}addEventListener('scroll',rq,{passive:true});addEventListener('resize',draw);draw();if(document.fonts)document.fonts.ready.then(draw);
+/* sunrise on load */
+(function(){var t0=0;requestAnimationFrame(function f(t){t0=t0||t;var e=Math.min(1,(t-t0-100)/1400);e=Math.max(0,e);ld=1-Math.pow(1-e,3);draw();if(e<1)requestAnimationFrame(f)})})();
+})();
+</script>
+<script src="book.js?v=3"></script>
+</body></html>
